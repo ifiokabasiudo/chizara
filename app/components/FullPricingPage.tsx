@@ -69,7 +69,7 @@ export default function PricingPage() {
                         </h2>
 
                         <p className="mt-4 text-[17px] leading-7 text-[#53636B]">
-                            Chizara Therapeutic Services currently accepts the following
+                            We currently accept the following
                             payment options and insurance:
                         </p>
                     </div>

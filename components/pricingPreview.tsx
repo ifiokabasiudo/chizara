@@ -8,7 +8,7 @@ export default function PricingPreview() {
 
         <div className="mx-auto text-gray-700 mb-8 text-lg">
           <p className="mb-4">
-            Chizara Therapeutic Services currently accepts the following payment
+            We accept the following payment
             options and insurance:
           </p>
 

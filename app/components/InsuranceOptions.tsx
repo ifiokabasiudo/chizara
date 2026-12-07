@@ -30,8 +30,8 @@ export default function InsuranceOptions({
     return (
         <div
             className={`grid gap-5 ${showPrivatePay
-                    ? "md:grid-cols-3"
-                    : "sm:grid-cols-2"
+                ? "md:grid-cols-3"
+                : "sm:grid-cols-2"
                 }`}
         >
             {showPrivatePay && (
@@ -68,7 +68,7 @@ export default function InsuranceOptions({
 
                 {!compact && (
                     <p className="mt-3 max-w-[310px] text-[16px] leading-7 text-[#4D5D66]">
-                        Chizara Therapeutic Services accepts UnitedHealthcare insurance.
+                        We accept United Healthcare insurance.
                         Coverage and benefits may vary by individual plan.
                     </p>
                 )}
@@ -95,7 +95,7 @@ export default function InsuranceOptions({
 
                 {!compact && (
                     <p className="mt-3 max-w-[310px] text-[16px] leading-7 text-[#4D5D66]">
-                        Chizara Therapeutic Services accepts CareFirst BlueCross
+                        We accept CareFirst BlueCross
                         BlueShield. Coverage and benefits may vary by plan.
                     </p>
                 )}

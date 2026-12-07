@@ -170,8 +170,7 @@ export default function ContactForm() {
       </div>
 
       <p className="text-sm text-gray-300 mt-6 max-w-md">
-        * Chizara Therapeutic Services currently accepts Private Pay, UnitedHealth
-        care and CareFirst BlueCross BlueShield health Insurance. Superbills are also available upon request for
+        * We accept United Healthcare, CareFirst BlueCross BlueShield and Private Pay. Superbills are also available upon request for
         possible reimbursement when applicable. We do not take Medicaid or Medicare at this time.
       </p>
 

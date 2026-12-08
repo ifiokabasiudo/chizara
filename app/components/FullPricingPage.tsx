@@ -109,6 +109,16 @@ export default function PricingPage() {
                             Schedule a Session
                         </Link>
                     </div>
+
+                    <div className="mt-5">
+                        If you've got any questions, please reach out to us at{" "}
+                        <a
+                            href="tel:+12404385308"
+                            className="underline underline-offset-2 py-3 rounded-full hover:cursor-pointer"
+                        >
+                            +1 (240) 438-5308
+                        </a>
+                    </div>
                 </section>
             </section>
         </main>

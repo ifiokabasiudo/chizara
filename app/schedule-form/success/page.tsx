@@ -19,7 +19,7 @@ export default function ContactSuccessPage() {
 
         {/* Message */}
         <p className="text-gray-600 mb-8 leading-relaxed">
-          Thank you for reaching out to Chizara Therapeutic Services.  
+          Thank you for reaching out to Chizara Therapeutic Services.
           Your message has been received, and someone from our team will
           contact you shortly to follow up.
         </p>
@@ -31,6 +31,16 @@ export default function ContactSuccessPage() {
         >
           Back to Home
         </Link>
+
+        <div className="mt-5 text-black">
+          If you've got any questions, please reach out to us at{" "}
+          <a
+            href="tel:+12404385308"
+            className="underline underline-offset-2 py-3 rounded-full hover:cursor-pointer"
+          >
+            +1 (240) 438-5308
+          </a>
+        </div>
       </div>
     </main>
   );

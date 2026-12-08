@@ -309,6 +309,13 @@ export default function Navbar() {
           Contact
         </a>
 
+        <a
+          href="tel:+12404385308"
+          className="hidden md:inline-flex border border-gray-400 text-gray-600 rounded-full px-6 py-2 hover:bg-gray-700 hover:text-white transition"
+        >
+          +1 (240) 438-5308
+        </a>
+
         {/* MOBILE TOGGLE */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
@@ -322,7 +329,7 @@ export default function Navbar() {
 
       {/* MOBILE MENU */}
       {mobileOpen && (
-        <div className="md:hidden px-6 py-6 space-y-6 text-gray-700">
+        <div className="md:hidden px-6 py-6 space-y-6 text-gray-700 text-center">
           <a href="/" className="block text-lg">
             Home
           </a>
@@ -331,12 +338,12 @@ export default function Navbar() {
           <div>
             <button
               onClick={() =>
-                // setAboutOpen(!aboutOpen)
-                {
-                  setMobileAboutOpen((prev) => !prev);
-                  console.log(mobileAboutOpen);
-                  setMobileServicesOpen(false);
-                }
+              // setAboutOpen(!aboutOpen)
+              {
+                setMobileAboutOpen((prev) => !prev);
+                console.log(mobileAboutOpen);
+                setMobileServicesOpen(false);
+              }
               }
               className="text-lg font-medium"
             >
@@ -378,12 +385,21 @@ export default function Navbar() {
             )}
           </div>
 
-          <a
-            href="/schedule-form"
-            className="inline-block border border-gray-400 rounded-full px-8 py-2 hover:bg-gray-700 hover:text-white transition"
-          >
-            Contact
-          </a>
+          <div className="flex flex-col gap-4 mt-6 text-center">
+            <a
+              href="/schedule-form"
+              className="inline-block border border-gray-400 rounded-full px-8 py-2 hover:bg-gray-700 hover:text-white transition"
+            >
+              Contacts
+            </a>
+
+            <a
+              href="tel:+12404385308"
+              className="inline-block border border-gray-400 rounded-full px-8 py-2 hover:bg-gray-700 hover:text-white transition"
+            >
+              +1 (240) 438-5308
+            </a>
+          </div>
         </div>
       )}
     </header>

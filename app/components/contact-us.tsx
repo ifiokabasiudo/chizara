@@ -56,12 +56,21 @@ export default function ContactUs() {
               your journey toward healing and emotional wellbeing.
             </p>
 
-            <a
-              href="/schedule-form"
-              className="border border-white px-10 py-3 rounded-full hover:cursor-pointer"
-            >
-              Get In Touch With Our Therapist
-            </a>
+            <div className="flex flex-col md:flex-row gap-4 items-center">
+              <a
+                href="/schedule-form"
+                className="border border-white px-10 py-3 rounded-full hover:cursor-pointer"
+              >
+                Get In Touch With Our Therapist
+              </a>
+
+              <a
+                href="tel:+12404385308"
+                className="border border-white px-10 py-3 rounded-full hover:cursor-pointer"
+              >
+                +1 (240) 438-5308
+              </a>
+            </div>
           </div>
 
           {/* <form className="space-y-8">
